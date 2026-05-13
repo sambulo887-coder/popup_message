@@ -1,0 +1,148 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Hero Section</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#0f172a;
+      color:white;
+    }
+
+    .hero{
+      width:100%;
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:60px 8%;
+      background:linear-gradient(
+        135deg,
+        #0f172a,
+        #1e3a8a,
+        #38bdf8
+      );
+    }
+
+    .hero-container{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:50px;
+      flex-wrap:wrap;
+      width:100%;
+      max-width:1300px;
+    }
+
+    .hero-text{
+      flex:1;
+      min-width:300px;
+    }
+
+    .hero-text h1{
+      font-size:70px;
+      line-height:1.1;
+      margin-bottom:20px;
+      font-weight:900;
+    }
+
+    .hero-text span{
+      color:#38bdf8;
+    }
+
+    .hero-text p{
+      font-size:18px;
+      line-height:1.8;
+      margin-bottom:30px;
+      color:#dbeafe;
+      max-width:600px;
+    }
+
+    .hero-btn{
+      display:inline-block;
+      padding:16px 38px;
+      background:#38bdf8;
+      color:#fff;
+      text-decoration:none;
+      border-radius:50px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .hero-btn:hover{
+      background:#0ea5e9;
+      transform:translateY(-4px);
+    }
+
+    .hero-image{
+      flex:1;
+      min-width:320px;
+      display:flex;
+      justify-content:center;
+    }
+
+    .hero-image img{
+      width:100%;
+      max-width:650px;
+      border-radius:25px;
+      box-shadow:0 20px 50px rgba(0,0,0,0.4);
+    }
+
+    @media(max-width:900px){
+      .hero-container{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      .hero-text h1{
+        font-size:48px;
+      }
+
+      .hero-text p{
+        margin:auto;
+        margin-bottom:30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+
+    <div class="hero-container">
+
+      <div class="hero-text">
+        <h1>
+          Discover The <span>Weather</span>
+        </h1>
+
+        <p>
+          Explore sunny, rainy, cloudy, stormy, snowy,
+          windy, and foggy weather conditions with a
+          modern weather experience website hero section.
+        </p>
+
+        <a href="#" class="hero-btn">
+          Explore Weather
+        </a>
+      </div>
+
+      <div class="hero-image">
+        <img src="weather.svg" alt="Weather illustration">
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>

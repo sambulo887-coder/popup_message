@@ -1,0 +1,25 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="cloudGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="40" fill="url(#skyGrad)" />
+  <circle cx="240" cy="160" r="80" fill="#facc15" />
+  <g opacity="0.9">
+    <path d="M450 320c0-40 34-72 76-72 13 0 26 3 37 9 22-40 66-68 116-68 76 0 138 62 138 138 0 76-62 138-138 138H500c-56 0-102-46-102-102z" fill="url(#cloudGrad)" />
+    <ellipse cx="520" cy="380" rx="160" ry="70" fill="url(#cloudGrad)" />
+  </g>
+  <path d="M180 420c18-13 52-33 76-21 20 10 24 46 5 61-20 15-54 12-76 0-14-8-26-19-32-34z" fill="#ffffff" opacity="0.85" />
+  <path d="M220 410c30-20 80-30 112-12 24 14 28 54 8 72-25 24-80 26-108 8-18-13-28-36-12-68z" fill="#ffffff" opacity="0.85" />
+  <g opacity="0.9">
+    <circle cx="570" cy="220" r="10" fill="#f8fafc" />
+    <circle cx="620" cy="230" r="8" fill="#f8fafc" />
+    <circle cx="690" cy="200" r="12" fill="#f8fafc" />
+  </g>
+</svg>
